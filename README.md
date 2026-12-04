@@ -1,4 +1,4 @@
-# stefanf/net-fill-indicator
+# stefanf/net-indicator
 
 A Noctalia v5 plugin: themed network up/down fill indicators as fixed-width
 self-drawn SVG icons.
@@ -23,7 +23,7 @@ Mbit-or-Gbit rate readout.
 ## Install
 
 ```
-noctalia msg plugins source add net-fill-indicator git <this repo's URL>
+noctalia msg plugins source add net-indicator git <this repo's URL>
 ```
 
 Then add two `net` widget instances to your bar config — one with

@@ -1,5 +1,5 @@
 --!nonstrict
--- net-fill-indicator — self-drawn, fixed-size SVG "fill gauge" icon (arrow
+-- net-indicator — self-drawn, fixed-size SVG "fill gauge" icon (arrow
 -- down/up, filling bottom-up with magnitude).
 --
 -- Trimmed copy of the private stefanf/sysbar plugin's gauge.luau: keeps only

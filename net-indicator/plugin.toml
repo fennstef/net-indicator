@@ -1,4 +1,4 @@
-# Net Fill Indicator — themed network up/down fill indicators, Noctalia v5
+# Net Indicator — themed network up/down fill indicators, Noctalia v5
 # plugin.
 #
 # Replaces the built-in `net-down`/`net-up` sysmon widgets (compiled into
@@ -14,8 +14,8 @@
 # technique to a self-drawn, fixed-size SVG icon instead of a ring. See
 # LICENSE in this directory.
 
-id = "stefanf/net-fill-indicator"
-name = "Net Fill Indicator"
+id = "stefanf/net-indicator"
+name = "Net Indicator"
 version = "0.1.0"
 # 26 for noctalia.getSetting (gauge.luau reads theme.source/theme.pure_black_dark
 # through it, same gate ring.luau needed it for).

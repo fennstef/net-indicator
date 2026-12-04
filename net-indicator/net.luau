@@ -1,5 +1,5 @@
 --!nonstrict
--- net-fill-indicator — network fill indicator (thin presentation client).
+-- net-indicator — network fill indicator (thin presentation client).
 --
 -- Copied from the private stefanf/sysbar plugin's net.luau. A sibling copy
 -- of this file (and of gauge.luau's palette-resolution logic) lives in

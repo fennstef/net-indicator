@@ -1,6 +1,6 @@
 [[plugin]]
-id = "stefanf/net-fill-indicator"
-name = "Net Fill Indicator"
+id = "stefanf/net-indicator"
+name = "Net Indicator"
 version = "0.1.0"
 author = "Stefan Fenn"
 license = "MIT"

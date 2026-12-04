@@ -1,5 +1,5 @@
 --!nonstrict
--- net-fill-indicator — headless service (data owner for the two net widget
+-- net-indicator — headless service (data owner for the two net widget
 -- instances: direction = down / up).
 --
 -- Trimmed copy of the private stefanf/sysbar plugin's service.luau: keeps
