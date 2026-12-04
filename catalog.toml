@@ -1,0 +1,9 @@
+[[plugin]]
+id = "stefanf/net-fill-indicator"
+name = "Net Fill Indicator"
+version = "0.1.0"
+author = "Stefan Fenn"
+license = "MIT"
+description = "Themed network up/down fill indicators as fixed-width self-drawn icons, replacing the stock net-down/net-up sysmon widgets."
+tags = ["system", "network", "indicator", "bar", "service"]
+plugin_api = 26
