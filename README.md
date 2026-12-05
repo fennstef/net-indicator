@@ -40,9 +40,6 @@ Then add two `net` widget instances to your bar config — one with
   `noctalia theme` subprocesses across widget instances on every restart).
   Falls back to hard-coded accent colors in that case; custom/community/
   builtin palette sources are unaffected.
-- `thumbnail.webp` is not yet included — a real screenshot of both rendered
-  down/up indicators in a themed bar is still a manual follow-up task.
-
 ## Dependencies
 
 None beyond what Noctalia itself guarantees — sampling reads
